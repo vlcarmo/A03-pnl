@@ -1,0 +1,8 @@
+﻿,precision,recall,f1-score,support
+Acesso,1.0,1.0,1.0,112.0
+Hardware,1.0,1.0,1.0,67.0
+Infraestrutura,1.0,1.0,1.0,218.0
+Software,1.0,1.0,1.0,165.0
+accuracy,1.0,1.0,1.0,1.0
+macro avg,1.0,1.0,1.0,562.0
+weighted avg,1.0,1.0,1.0,562.0

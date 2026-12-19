@@ -1,0 +1,70 @@
+{
+  "total": 3000,
+  "textos_distintos": 94,
+  "treino": 2438,
+  "teste": 562,
+  "categoria": {
+    "acuracia": 1.0,
+    "por_classe": {
+      "Acesso": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 112.0
+      },
+      "Hardware": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 67.0
+      },
+      "Infraestrutura": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 218.0
+      },
+      "Software": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 165.0
+      }
+    }
+  },
+  "responsavel": {
+    "acuracia": 0.9430604982206405,
+    "por_classe": {
+      "Ana Souza": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 112.0
+      },
+      "Bruno Lima": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 67.0
+      },
+      "Carla Mendes": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 218.0
+      },
+      "Diego Santos": {
+        "precision": 1.0,
+        "recall": 0.4482758620689655,
+        "f1-score": 0.6190476190476191,
+        "support": 58.0
+      },
+      "Eduardo Costa": {
+        "precision": 0.7697841726618705,
+        "recall": 1.0,
+        "f1-score": 0.8699186991869918,
+        "support": 107.0
+      }
+    }
+  }
+}
