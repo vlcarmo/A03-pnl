@@ -1,0 +1,7 @@
+pandas
+openpyxl
+nltk
+spacy
+scikit-learn
+streamlit
+joblib
